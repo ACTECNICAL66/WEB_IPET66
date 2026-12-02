@@ -1,0 +1,17 @@
+IPET 66 - Como abrir la web en Windows
+======================================
+
+1. Extrae TODO el ZIP en una carpeta NUEVA. No ejecutes el .bat desde dentro del ZIP.
+2. Instala Node.js LTS (se recomienda version 22) desde https://nodejs.org/
+3. Abre la carpeta del proyecto y hace doble clic en INICIAR_WEB.bat.
+4. La primera vez instalara las dependencias; se necesita Internet. Luego
+   preparara la web y abrira el navegador cuando el servidor este listo.
+5. Mantene abierta la ventana "Servidor local - IPET 66" mientras uses el sitio.
+   Para cerrarlo, cerra esa ventana. La direccion es http://127.0.0.1:32166/
+
+Si el puerto esta ocupado, cerra la ventana del servidor anterior y volve a
+intentarlo. Si el navegador muestra una version vieja, presiona Ctrl + F5.
+
+Esto abre una vista local en esa computadora; no publica la pagina en Internet.
+La mesa de entradas digital necesita configuracion, revision de seguridad y
+un mecanismo de gestion antes de usar datos personales. Ver README.md.
