@@ -9,7 +9,7 @@ export const school = {
   postalCode: "X5000",
   phoneDisplay: "0351 433-2330",
   phoneHref: "tel:+543514332330",
-  email: "ipem66@gmail.com",
+  email: "ipet66oficial@gmail.com",
   mapUrl:
     "https://www.google.com/maps/search/?api=1&query=IPET+66+Dr+Jose+Antonio+Balseiro+Hipolito+Yrigoyen+258+Cordoba",
 };
