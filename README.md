@@ -28,6 +28,10 @@ Para habilitar la mesa de entradas se necesita PostgreSQL, definir `DATABASE_URL
 
 - Las imágenes de la galería y los enlaces de Instagram y WhatsApp provienen de la página compartida https://white-crow-885154.hostingersite.com/. Verificar los canales, la autoría y los permisos, en particular los consentimientos para imágenes de estudiantes, antes de publicar. El retrato de Tamburini conserva la identificación de esa página y requiere verificación.
 
+## Fotografías recientes
+
+La galería incluye portadas de publicaciones del Instagram @ipet66.balseiro sobre ONIET 2026, Expo Balseiro 2026 Chicas en Ingeniería, CARLA 2026 y actividades de la comunidad; también incluye una publicación de Educación Técnica Córdoba sobre ONIET. La imagen del encuentro en la escuela procede de una nota de la Universidad Blas Pascal. Cada imagen reciente enlaza a su fuente. Verificar derechos de reproducción y autorizaciones de las personas fotografiadas, especialmente estudiantes menores, antes de publicar.
+
 ## Materias y temarios
 
 La sección incluye enlaces a programas de la carpeta de Google Drive compartida, ordenados por año. Los temas se consultan al abrir cada documento. La lista está guardada en `src/lib/temarios.json` y no se sincroniza sola: al agregar, cambiar o eliminar archivos en Drive hay que actualizarla y volver a compilar. Los enlaces a la carpeta de cada año permiten consultar siempre su contenido actual. Las fechas, vigencia, permisos y disponibilidad de cada documento deben confirmarse con la escuela; existen archivos de diferentes ciclos.
