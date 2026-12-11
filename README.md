@@ -36,6 +36,10 @@ La galería incluye portadas de publicaciones del Instagram @ipet66.balseiro sob
 
 La sección incluye enlaces a programas de la carpeta de Google Drive compartida, ordenados por año. Los temas se consultan al abrir cada documento. La lista está guardada en `src/lib/temarios.json` y no se sincroniza sola: al agregar, cambiar o eliminar archivos en Drive hay que actualizarla y volver a compilar. Los enlaces a la carpeta de cada año permiten consultar siempre su contenido actual. Las fechas, vigencia, permisos y disponibilidad de cada documento deben confirmarse con la escuela; existen archivos de diferentes ciclos.
 
+## Chip Laboratory 66
+
+El apartado de recursos enlaza al sitio externo https://chiplabs66.pages.dev/ y menciona a Alejandro Cantón y al Centro de Estudiantes. La web institucional no aloja sus herramientas ni su cuenta: el ingreso, la disponibilidad, los datos y sus condiciones dependen del servicio externo.
+
 ## Tipografía
 
 DM Sans y Newsreader se sirven desde `public/fonts`, sin depender de un CDN durante la navegación. Son familias de Google Fonts bajo licencia SIL Open Font License; sus textos se incluyen junto a los archivos de tipografía.

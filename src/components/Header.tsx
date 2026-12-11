@@ -5,7 +5,7 @@ import { Menu, X, ArrowUpRight, ChevronDown } from "lucide-react";
 
 const groups = [
   { label:"Institución", links:[{href:"/#escuela",label:"Nuestra escuela"},{href:"/#identidad",label:"Misión y visión"},{href:"/#balseiro",label:"José Antonio Balseiro"}] },
-  { label:"Formación", links:[{href:"/#propuesta",label:"Propuesta educativa"},{href:"/#temarios",label:"Materias y temarios"},{href:"/#recorrido",label:"Recorrido de aprendizaje"},{href:"/#taller",label:"Talleres y proyectos"}] },
+  { label:"Formación", links:[{href:"/#propuesta",label:"Propuesta educativa"},{href:"/#temarios",label:"Materias y temarios"},{href:"/#chiplabs",label:"ChipLabs para estudiantes"},{href:"/#recorrido",label:"Recorrido de aprendizaje"},{href:"/#taller",label:"Talleres y proyectos"}] },
   { label:"Comunidad", links:[{href:"/#vida",label:"Vida escolar"},{href:"/#galeria",label:"Galería de fotos"},{href:"/#ingreso",label:"Ingreso"},{href:"/#tramites",label:"Trámites y servicios"}] },
 ];
 export function Brand() { return <span className="new-brand"><img src="/images/colegio/escudo-nuevo.png" width="45" height="62" alt="Escudo del IPET 66"/><span><strong>IPET N.º 66</strong><small>Dr. José Antonio Balseiro</small></span></span> }
